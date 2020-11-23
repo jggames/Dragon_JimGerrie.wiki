@@ -1,5 +1,5 @@
 Welcome to the Dragon_JimGerrie wiki!
 
 # Questions for the Author
-What version(s) of Visual Basic is this program for? 
-How do you compile and run it? 
+1. What version(s) of Visual Basic is this program for? 
+1. How do you compile and run it? 
